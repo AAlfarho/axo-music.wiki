@@ -21,11 +21,13 @@
 | `explicit`           | boolean   | not null,                      |
 | `img_url`            | string    | not null                       |
 | `release_yr`         | integer   | not null, indexed, foreign key |
+| `artist_id`           | integer   | not null, indexed, foreign key |
 | `album_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
 + `album_id` references `album`  
++ `artist_id` references `artist`  
 
 ## `album`
 | column name          | data type | details                        |
@@ -70,7 +72,7 @@
 
 + `playlist_id` references `playlist`  
 + `song_id` references `song`
-+ index on `[:user_id, :friend_id], unique: true`
++ index on `[:user_id, :playlist_id], unique: true`
 
 ## `friendship`
 | column name       | data type | details                        |
