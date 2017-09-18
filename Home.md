@@ -1,8 +1,8 @@
-Welcome to the Macuilfy wiki!
+Welcome to the Axo Music wiki the digital music platform for the Mexican indie scene!
 
-# Macuilfy Proposal
+# Axo Music Proposal
 
-[Macuilfy Heroku](https://macuilfy.herokuapp.com/) (this link doesn't work yet :P)
+[Macuilfy Heroku](https://axo-music.herokuapp.com/) (this link doesn't work yet :P)
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
