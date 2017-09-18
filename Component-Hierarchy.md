@@ -33,7 +33,7 @@
 
 ### Show playlist
 + `ShowPlaylistContainer` + `PlaylistShow`
-  + Route: `/#/user/:userID/playlists/:playlistID``
+  + Route: `/#/user/:userID/playlists/:playlistID`
   + State: `playlists[:id], users[:id]`
   + Components:
       + `PlaylistInfoDisplay`
