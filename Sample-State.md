@@ -63,13 +63,17 @@
         id: 2,
         username: "friend_1",
         img_url: "/some_path/where/we/can/find/the/user/avatar",
-        current_user_follows: true
+        current_user_follows: true,
+        friend_ids: [], //load on a need basis
+        playlists_ids: [] //load on a need basis
       }
       3: {
         id: 3,
         username: "friend_2",
         img_url: "/some_path/where/we/can/find/the/user/avatar",
-        current_user_follows: true
+        current_user_follows: true,
+        friend_ids: [], //load on a need basis
+        playlists_ids: [] //load on a need basis
       }
     }
   },
@@ -86,6 +90,7 @@
       id: 57,
       username: "alfaro",
       img_url: "/some_path/where/we/can/find/the/user/avatar",
+      friend_ids: [2,3],
       playlists_ids : [1,2,3]
     }
   },
