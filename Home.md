@@ -9,4 +9,4 @@ Welcome to the Macuilfy wiki!
 + [Component Hierarchy](component-hierarchy)
 + [Sample State](sample-state)
 + [Routes](routes)
-+ [Schema](schema)
++ [Schema](db-schema)
