@@ -2,7 +2,7 @@ Welcome to the Macuilfy wiki!
 
 # Macuilfy Proposal
 
-[Macuilfy Heroku]() (this link doesn't work yet :P)
+[Macuilfy Heroku](https://macuilfy.herokuapp.com/) (this link doesn't work yet :P)
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
