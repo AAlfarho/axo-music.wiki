@@ -2,7 +2,7 @@ Welcome to the Axo Music wiki the digital music platform for the Mexican indie s
 
 # Axo Music Proposal
 
-[Macuilfy Heroku](https://axo-music.herokuapp.com/) (this link doesn't work yet :P)
+[Axo-Music Heroku](https://axo-music.herokuapp.com/) (this link doesn't work yet :P)
 
 + [MVP list](mvp-list)
 + [Wireframes](wireframes)
