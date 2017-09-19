@@ -81,7 +81,7 @@
     loading: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     media_player: ["Error while reproducing song."]
 
   },
