@@ -33,7 +33,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `name`               | string    | not null                       |
+| `title`              | string    | not null                       |
 | `img_url`            | string    | not null                       |
 | `artist_id`          | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
