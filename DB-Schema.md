@@ -20,7 +20,7 @@
 | `length`             | integer   | not null,                      |
 | `explicit`           | boolean   | not null,                      |
 | `img_url`            | string    | not null                       |
-| `release_yr`         | integer   | not null, indexed, foreign key |
+| `release_yr`         | integer   | not null,                      |
 | `artist_id`          | integer   | not null, indexed, foreign key |
 | `album_id`           | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
