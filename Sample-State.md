@@ -82,7 +82,8 @@
   },
   errors: {
     session: ["Incorrect username/password combination"],
-    media_player: ["Error while reproducing song."]
+    media_player: ["Error while reproducing song."],
+    playlist: ["Unknown playlist"]
 
   },
   session: {
