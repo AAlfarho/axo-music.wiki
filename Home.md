@@ -1,4 +1,4 @@
-Welcome to the Axo Music wiki the digital music platform for the Mexican indie scene!
+Welcome to the Axo Music wiki the digital music platform the indie scene!
 
 # Axo Music Proposal
 
