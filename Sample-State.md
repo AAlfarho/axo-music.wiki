@@ -6,25 +6,25 @@
     songs : {
       15 : {
         id: 15,
-        title: 'One Another',
+        name: 'One Another',
         artist: 'Mac Demarco',
         file_path: '/some_path/where/we/can/find/the/song.mp3'
       },
       43 : {
         id: 43,
-        title: 'Gimme Tha Power',
+        name: 'Gimme Tha Power',
         artist: 'Molotov',
         file_path: '/some_path/where/we/can/find/the/song.mp3'
       },
       234 : {
         id: 234,
-        title: 'Gimme Tha Power',
+        name: 'Gimme Tha Power',
         artist: 'Molotov',
         file_path: '/some_path/where/we/can/find/the/song.mp3'
       },
       33 : {
         id: 33,
-        title: 'Primitive',
+        name: 'Primitive',
         artist: 'Real Estate',
         file_path: '/some_path/where/we/can/find/the/song.mp3'
       }
